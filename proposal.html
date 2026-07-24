@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stillburn Solar Assessment</title>
+  <link rel="stylesheet" href="./proposal.css">
+</head>
+<body>
+  <main class="proposal">
+
+    <!-- PAGE 1 — COVER -->
+    <section class="page page-cover">
+      <header class="topbar">
+        <div class="wordmark">STILLBURN</div>
+        <div class="document-meta">
+          <span data-bind="reference">SB-20260718-00000000</span>
+          <span data-bind="issuedDate">Issued 18 July 2026</span>
+        </div>
+      </header>
+
+      <div class="cover-grid">
+        <div class="cover-copy">
+          <div class="eyebrow">Residential solar assessment</div>
+          <h1>Power your home<br>with more certainty.</h1>
+          <p class="lead">
+            A site-specific solar and storage recommendation prepared for
+            <strong data-bind="customerName">Taylor Morgan</strong>.
+          </p>
+        </div>
+
+        <aside class="cover-summary">
+          <div class="summary-label">Recommended system</div>
+          <div class="summary-value"><span data-bind="systemSize">18.48</span><small>kW</small></div>
+          <div class="summary-caption"><span data-bind="panelCount">42</span> premium solar panels</div>
+        </aside>
+      </div>
+
+      <div class="cover-visual">
+        <svg viewBox="0 0 1200 620" role="img" aria-label="Stylised rooftop solar layout">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#eff8f1"/>
+              <stop offset="100%" stop-color="#cfe5d3"/>
+            </linearGradient>
+            <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#163c36"/>
+              <stop offset="100%" stop-color="#2f6659"/>
+            </linearGradient>
+          </defs>
+          <rect width="1200" height="620" rx="38" fill="url(#sky)"/>
+          <circle cx="1020" cy="110" r="64" fill="#8fcf9b" opacity=".9"/>
+          <path d="M120 430 L600 120 L1080 430 Z" fill="#d8e8da" stroke="#7ca68b" stroke-width="8"/>
+          <path d="M240 435 H960 V550 H240 Z" fill="#e7f1e8" stroke="#7ca68b" stroke-width="8"/>
+          <g id="cover-panels"></g>
+          <path d="M105 545 H1095" stroke="#8db79a" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+
+        <div class="floating-card floating-card-a">
+          <span class="icon-chip">↗</span>
+          <div><small>Estimated annual generation</small><strong><span data-bind="annualGeneration">28,474</span> kWh</strong></div>
+        </div>
+
+        <div class="floating-card floating-card-b">
+          <span class="icon-chip">✓</span>
+          <div><small>Current usage coverage</small><strong><span data-bind="usageCoverage">100</span>%</strong></div>
+        </div>
+      </div>
+
+      <footer class="cover-footer">
+        <div>
+          <span class="eyebrow">Prepared for</span>
+          <strong data-bind="customerName">Taylor Morgan</strong>
+          <span data-bind="propertyAddress">1/34 Michel Drive, Currumbin Waters QLD 4223</span>
+        </div>
+        <div class="validity">
+          Valid until <span data-bind="validUntil">1 August 2026</span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- PAGE 2 — PROPERTY -->
+    <section class="page">
+      <header class="section-header">
+        <div>
+          <div class="eyebrow">01 · Property overview</div>
+          <h2>Your rooftop, assessed.</h2>
+          <p>Google rooftop data, Stillburn commercial logic and your stated energy usage combined into one recommendation.</p>
+        </div>
+        <div class="page-number">02</div>
+      </header>
+
+      <div class="property-card">
+        <div class="property-map">
+          <svg viewBox="0 0 1000 560" preserveAspectRatio="none" role="img" aria-label="Indicative rooftop panel layout">
+            <defs>
+              <linearGradient id="mapbg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#d9e8d8"/>
+                <stop offset="100%" stop-color="#adc9b3"/>
+              </linearGradient>
+            </defs>
+            <rect width="1000" height="560" fill="url(#mapbg)"/>
+            <path d="M105 392 L500 92 L895 392 Z" fill="#dbe8d7" stroke="#5f8b73" stroke-width="10"/>
+            <path d="M180 395 H820 V495 H180 Z" fill="#e8f1e9" stroke="#5f8b73" stroke-width="10"/>
+            <g id="property-panels"></g>
+            <g transform="translate(874 58)">
+              <circle r="34" fill="#fff" opacity=".94"/>
+              <path d="M0 -21 L8 3 L0 -1 L-8 3 Z" fill="#1d6356"/>
+              <text x="0" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1d6356">N</text>
+            </g>
+          </svg>
+          <div class="map-badge">Imagery quality · <strong data-bind="imageryQuality">High</strong></div>
+        </div>
+
+        <div class="property-details">
+          <div class="detail-row">
+            <span>Property</span>
+            <strong data-bind="propertyAddress">1/34 Michel Drive, Currumbin Waters QLD 4223</strong>
+          </div>
+          <div class="detail-row">
+            <span>Imagery date</span>
+            <strong data-bind="imageryDate">1 June 2025</strong>
+          </div>
+          <div class="detail-row">
+            <span>Assessment status</span>
+            <strong class="status status-review">Indicative</strong>
+          </div>
+          <div class="detail-row">
+            <span>Panel order</span>
+            <strong>Provider-optimised</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="metric-grid metric-grid-4">
+        <article class="metric-card">
+          <div class="metric-icon">▦</div>
+          <span>Solar panels</span>
+          <strong><span data-bind="panelCount">42</span></strong>
+          <small>Selected layout</small>
+        </article>
+        <article class="metric-card">
+          <div class="metric-icon">☀</div>
+          <span>System size</span>
+          <strong><span data-bind="systemSize">18.48</span> kW</strong>
+          <small>DC capacity</small>
+        </article>
+        <article class="metric-card">
+          <div class="metric-icon">↗</div>
+          <span>Annual generation</span>
+          <strong><span data-bind="annualGeneration">28,474</span></strong>
+          <small>kWh per year</small>
+        </article>
+        <article class="metric-card">
+          <div class="metric-icon">◎</div>
+          <span>Usage coverage</span>
+          <strong><span data-bind="usageCoverage">100</span>%</strong>
+          <small>Indicative offset</small>
+        </article>
+      </div>
+
+      <div class="callout">
+        <div class="callout-icon">i</div>
+        <div>
+          <strong>What this assessment means</strong>
+          <p>The layout is based on available imagery and modelled roof geometry. Final panel positioning, cable paths and electrical design remain subject to a Stillburn site inspection.</p>
+        </div>
+      </div>
+
+      <footer class="page-footer"><span>Stillburn Solar · Gold Coast, Queensland</span><span data-bind="reference">SB-20260718-00000000</span></footer>
+    </section>
+
+    <!-- PAGE 3 — ENERGY -->
+    <section class="page">
+      <header class="section-header">
+        <div>
+          <div class="eyebrow">02 · Energy sizing</div>
+          <h2>Designed around how you use power.</h2>
+          <p>Your estimated solar production is compared against your stated household consumption.</p>
+        </div>
+        <div class="page-number">03</div>
+      </header>
+
+      <div class="split-layout">
+        <div class="large-stat-card">
+          <span class="eyebrow">Estimated annual production</span>
+          <strong><span data-bind="annualGeneration">28,474</span></strong>
+          <span>kWh each year</span>
+          <div class="production-bar">
+            <div class="production-fill" data-width-bind="usageCoverage"></div>
+          </div>
+          <div class="bar-labels"><span>Current annual usage</span><span><span data-bind="annualConsumption">7,300</span> kWh</span></div>
+        </div>
+
+        <div class="stacked-stats">
+          <article>
+            <span>Average daily usage</span>
+            <strong><span data-bind="dailyUsage">20</span> kWh</strong>
+          </article>
+          <article>
+            <span>Annual household consumption</span>
+            <strong><span data-bind="annualConsumption">7,300</span> kWh</strong>
+          </article>
+          <article>
+            <span>Modelled usage coverage</span>
+            <strong><span data-bind="usageCoverage">100</span>%</strong>
+          </article>
+        </div>
+      </div>
+
+      <h3>Illustrative monthly generation</h3>
+      <div class="chart-card">
+        <div id="generation-chart" class="bar-chart" aria-label="Illustrative monthly solar generation chart"></div>
+        <div class="chart-note">Illustrative only. Final generation varies with orientation, weather, shading, equipment and system losses.</div>
+      </div>
+
+      <div class="statement-card">
+        <div>
+          <span class="eyebrow">In plain English</span>
+          <h3>Your system is designed to produce considerably more energy than your current annual usage.</h3>
+        </div>
+        <p>That creates headroom for future loads such as air-conditioning, pool equipment, electric vehicles or battery charging. Export limits and tariff structure should be reviewed before final design.</p>
+      </div>
+
+      <footer class="page-footer"><span>Stillburn Solar · Energy assessment</span><span data-bind="reference">SB-20260718-00000000</span></footer>
+    </section>
+
+    <!-- PAGE 4 — BATTERY -->
+    <section class="page">
+      <header class="section-header">
+        <div>
+          <div class="eyebrow">03 · Storage recommendation</div>
+          <h2>Use more of your solar, after the sun goes down.</h2>
+          <p>A battery recommendation based on your indicative household load and expected solar surplus.</p>
+        </div>
+        <div class="page-number">04</div>
+      </header>
+
+      <div class="battery-hero">
+        <div class="battery-copy">
+          <span class="eyebrow">Recommended battery</span>
+          <h3 data-bind="batteryName">Stillburn Home Battery</h3>
+          <div class="battery-capacity"><span data-bind="batteryCapacity">20</span><small>kWh usable</small></div>
+          <p>Configured to increase self-consumption, provide overnight coverage and create resilience during short outages where compatible backup hardware is installed.</p>
+        </div>
+        <div class="battery-visual">
+          <div class="battery-shell">
+            <div class="battery-level" data-height-bind="overnightCoverage"></div>
+            <div class="battery-percent"><span data-bind="overnightCoverage">92</span>%</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="metric-grid metric-grid-3">
+        <article class="metric-card emphasis">
+          <span>Overnight coverage</span>
+          <strong><span data-bind="overnightCoverage">92</span>%</strong>
+          <small>Indicative</small>
+        </article>
+        <article class="metric-card">
+          <span>Average-load backup</span>
+          <strong><span data-bind="backupHours">15</span> hrs</strong>
+          <small>Estimated duration</small>
+        </article>
+        <article class="metric-card">
+          <span>Daily solar charge</span>
+          <strong><span data-bind="dailySolarCharge">18</span> kWh</strong>
+          <small>Modelled average</small>
+        </article>
+      </div>
+
+      <div class="two-column-note">
+        <div class="check-list">
+          <h3>What the recommendation considers</h3>
+          <ul>
+            <li>Daily household usage</li>
+            <li>Expected solar surplus</li>
+            <li>Overnight consumption</li>
+            <li>Future electrification</li>
+          </ul>
+        </div>
+        <div class="soft-warning">
+          <strong>Important</strong>
+          <p>This is an autonomy estimate, not a guarantee of permanent off-grid operation. Seasonal production, load shedding, battery reserve settings and whole-home backup require site and electrical review.</p>
+        </div>
+      </div>
+
+      <footer class="page-footer"><span>Stillburn Solar · Battery assessment</span><span data-bind="reference">SB-20260718-00000000</span></footer>
+    </section>
+
+    <!-- PAGE 5 — INVESTMENT -->
+    <section class="page page-investment">
+      <header class="section-header">
+        <div>
+          <div class="eyebrow">04 · Indicative investment</div>
+          <h2>A clear starting point.</h2>
+          <p>Based on the active Stillburn pricebook and current assessment assumptions.</p>
+        </div>
+        <div class="page-number">05</div>
+      </header>
+
+      <div class="investment-hero">
+        <span class="eyebrow light">Indicative installed range</span>
+        <div class="price-range">
+          <span data-bind="priceLow">$48,500</span>
+          <small>to</small>
+          <span data-bind="priceHigh">$61,200</span>
+        </div>
+        <p>Final pricing depends on site access, electrical infrastructure, selected equipment, network requirements and final system design.</p>
+      </div>
+
+      <div class="included-grid">
+        <article><span>✓</span><div><strong>System design</strong><small>Site-specific engineering and layout</small></div></article>
+        <article><span>✓</span><div><strong>Premium equipment</strong><small>Final selection confirmed before approval</small></div></article>
+        <article><span>✓</span><div><strong>Professional installation</strong><small>Licensed and compliant workmanship</small></div></article>
+        <article><span>✓</span><div><strong>Commissioning</strong><small>Testing, monitoring and handover</small></div></article>
+      </div>
+
+      <div class="confirmation-panel">
+        <div>
+          <span class="eyebrow">Stillburn to confirm</span>
+          <h3>Final site and electrical requirements</h3>
+        </div>
+        <ul>
+          <li>Roof condition, access and final panel layout</li>
+          <li>Switchboard, metering and cable pathways</li>
+          <li>Network export limits and approval requirements</li>
+          <li>Final product availability and warranty selection</li>
+        </ul>
+      </div>
+
+      <footer class="page-footer"><span>Stillburn Solar · Indicative pricing</span><span data-bind="reference">SB-20260718-00000000</span></footer>
+    </section>
+
+    <!-- PAGE 6 — NEXT STEPS -->
+    <section class="page page-final">
+      <header class="section-header">
+        <div>
+          <div class="eyebrow">05 · Next steps</div>
+          <h2>From assessment to installation.</h2>
+          <p>A straightforward process with each major decision verified before work begins.</p>
+        </div>
+        <div class="page-number">06</div>
+      </header>
+
+      <ol class="timeline">
+        <li><span>01</span><div><strong>Review your assessment</strong><p>Talk through the system size, battery recommendation and current assumptions.</p></div></li>
+        <li><span>02</span><div><strong>Site verification</strong><p>Stillburn confirms roof access, electrical infrastructure and installation requirements.</p></div></li>
+        <li><span>03</span><div><strong>Final proposal</strong><p>Receive confirmed equipment, scope, pricing and warranties.</p></div></li>
+        <li><span>04</span><div><strong>Installation and commissioning</strong><p>Your system is installed, tested and handed over with monitoring.</p></div></li>
+      </ol>
+
+      <div class="final-cta">
+        <div>
+          <span class="eyebrow light">Ready to talk it through?</span>
+          <h2>Speak with Stillburn.</h2>
+          <p>Reply to the assessment email or contact the team to discuss your property, energy goals and installation options.</p>
+        </div>
+        <div class="contact-card">
+          <strong>Stillburn Solar</strong>
+          <span data-bind="phone">07 0000 0000</span>
+          <span data-bind="email">hello@stillburn.com.au</span>
+          <span>stillburn.com.au</span>
+        </div>
+      </div>
+
+      <div class="legal">
+        <strong>Assessment notice</strong>
+        <p>This document is indicative only and is subject to site verification, final design, equipment availability, network requirements and approval. Google Maps imagery and attribution are supplied by Google. This document does not imply Google endorsement.</p>
+      </div>
+
+      <footer class="page-footer"><span>Stillburn Solar · Gold Coast, Queensland</span><span>Valid until <span data-bind="validUntil">1 August 2026</span></span></footer>
+    </section>
+
+  </main>
+
+  <script src="./proposal.js"></script>
+</body>
+</html>
